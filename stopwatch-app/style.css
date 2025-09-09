@@ -1,0 +1,56 @@
+body {
+  min-height: max(884px, 100dvh);
+}
+
+.btn {
+  flex: 1;
+  min-width: 84px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 9999px;
+  height: 5rem;
+  font-size: 1.125rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  gap: 0.25rem;
+  color: #9eb7a8;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  width: 4rem;
+  border-radius: 9999px;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.nav-item.active .icon {
+  background-color: #1A4D2B;
+  color: #38e07b;
+}
+
+.nav-item.active .label {
+  color: #38e07b;
+  font-weight: bold;
+}

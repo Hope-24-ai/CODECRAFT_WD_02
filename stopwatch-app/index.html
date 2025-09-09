@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stopwatch</title>
+
+  
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500;700&family=Spline+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+
+  
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="bg-[#111714]">
+  <div class="relative flex size-full min-h-screen flex-col bg-[#111714] justify-between" style='font-family: "Spline Sans", "Noto Sans", sans-serif;'>
+
+    
+    <div class="flex-1 flex flex-col justify-center items-center px-4">
+      <h1 id="display" class="text-white tracking-tight text-[80px] font-medium leading-tight text-center" style='font-family: "Spline Sans Mono", monospace;'>00:00.00</h1>
+      
+      
+      <div class="flex gap-4 self-stretch pt-16 pb-8">
+        <button id="resetBtn" class="btn bg-[#29382f] text-white">Reset</button>
+        <button id="startPauseBtn" class="btn bg-[#1A4D2B] text-[#38e07b]">Start</button>
+        <button id="lapBtn" class="btn bg-[#1A2B4D] text-[#4da6ff]">Lap</button>
+      </div>
+
+      <div id="laps" class="w-full border-t border-[#29382f]"></div>
+    </div>
+
+    
+    <div class="sticky bottom-0">
+      <div class="flex gap-2 border-t border-[#29382f] bg-[#111714]/80 backdrop-blur-lg px-4 pb-3 pt-2">
+        <a class="nav-item active" href="#">
+          <div class="icon active"><span class="material-symbols-outlined">timer</span></div>
+          <p class="label active">Stopwatch</p>
+        </a>
+        <a class="nav-item" href="#"><div class="icon"><span class="material-symbols-outlined">schedule</span></div><p class="label">Alarm</p></a>
+        <a class="nav-item" href="#"><div class="icon"><span class="material-symbols-outlined">public</span></div><p class="label">World Clock</p></a>
+        <a class="nav-item" href="#"><div class="icon"><span class="material-symbols-outlined">hourglass_empty</span></div><p class="label">Timer</p></a>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
